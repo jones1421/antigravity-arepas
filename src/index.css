@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maize-50: #fff9e6;
+  --color-maize-100: #fff0b3;
+  --color-maize-200: #ffe680;
+  --color-maize-300: #ffdb4d;
+  --color-maize-400: #ffd11a;
+  --color-maize-500: #e6b800;
+  --color-maize-600: #b38f00;
+
+  --color-terracotta-50: #fcedea;
+  --color-terracotta-100: #f8cfc9;
+  --color-terracotta-500: #dd5e4a;
+  --color-terracotta-600: #b94231;
+}
+
+@layer base {
+  body {
+    @apply bg-maize-50 text-gray-900 antialiased;
+  }
+}
